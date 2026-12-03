@@ -1,0 +1,27 @@
+.presets {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 24px;
+}
+
+.presets span {
+  color: #536987;
+  font-weight: 800;
+  margin-right: 4px;
+}
+
+.presets button {
+  background: #f5f9ff;
+  border: 1px solid #b9cbe2;
+  border-radius: 999px;
+  color: #193c70;
+  cursor: pointer;
+  padding: 7px 10px;
+}
+
+.presets button:hover,
+.presets button:focus-visible {
+  background: #dcecff;
+}

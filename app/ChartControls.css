@@ -1,0 +1,23 @@
+.chart-heading {
+  align-items: flex-start;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.zoom-toggle {
+  background: #f5f9ff;
+  border: 1px solid #b9cbe2;
+  border-radius: 999px;
+  color: #193c70;
+  cursor: pointer;
+  flex: 0 0 auto;
+  font-size: .85rem;
+  padding: 6px 10px;
+}
+
+.zoom-toggle[aria-pressed='true'] { background: #193c70; color: #fff; }
+
+@media (max-width: 520px) {
+  .chart-heading { align-items: flex-start; flex-direction: column; }
+}

@@ -1,0 +1,65 @@
+.math-cards {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 20px;
+}
+
+.math-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.math-card h3 { margin-bottom: 4px; }
+.math-note { color: #63718b; font-size: .9rem; margin-bottom: 0; }
+.math-card .formula { font-size: .9rem; }
+.equation-line + .equation-line { border-top: 1px solid #e2e8f0; margin-top: 8px; padding-top: 8px; }
+.equation-line .formula { padding: 4px 0; }
+
+/* Keep KaTeX's screen-reader MathML available without rendering duplicate text. */
+.katex-mathml {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.outcome-row {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 16px;
+}
+
+.outcome-row div {
+  background: #f8fafc;
+  border-left: 3px solid #2c7be5;
+  padding: 12px;
+}
+
+.outcome-row strong, .outcome-row span { display: block; }
+.outcome-row span, .variable-legend { color: #52617a; font-size: .92rem; margin-top: 5px; }
+.variable-legend { margin: 16px 0 0; }
+
+.comparison-header { align-items: baseline; display: flex; gap: 12px; justify-content: space-between; margin-top: 20px; }
+.comparison-header h3 { margin-bottom: 0; }
+.comparison-header span { color: #63718b; font-size: .85rem; }
+.prior-chart { height: 260px; margin-top: 8px; }
+.comparison-details { color: #52617a; display: flex; flex-wrap: wrap; font-size: .84rem; gap: 6px 16px; margin-top: 8px; }
+
+@media (max-width: 520px) {
+  .comparison-header { align-items: flex-start; flex-direction: column; gap: 2px; }
+  .prior-chart { height: 300px; }
+}
+
+@media (max-width: 760px) {
+  .math-cards, .outcome-row { grid-template-columns: 1fr; }
+  .math-card .formula { font-size: .8rem; }
+}
